@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/iQnoeN/GradleJenkins'
+                git branch: 'main', url: 'https://github.com/RISHI152-stack/SimpleGradleApp.git'
             }
         }
 
